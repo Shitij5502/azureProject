@@ -1,0 +1,16 @@
+{
+	"name": "shitijazureproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "3dc122b9-1af5-4c03-8e6a-afc721b144fc",
+		"tenantId": "1488b9ad-84c5-43da-9bff-73a21a0d5245"
+	}
+}
